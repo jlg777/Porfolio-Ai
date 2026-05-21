@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J0RG1T0 | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of J0RG1T0 (@jlg777), a resilient Full Stack Web Developer from Mendoza, Argentina.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <header>
+        <nav>
+            <div class="logo">J0RG1T0</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle"><i class="ph ph-list"></i></div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content fade-in">
+                <span class="badge">Disponible para trabajar</span>
+                <h1>Hola, soy <span class="gradient-text">J0RG1T0</span></h1>
+                <h2>A resilient <span class="highlight">Full Stack</span> Web Developer</h2>
+                <p>Desde Mendoza, Argentina. Construyendo experiencias digitales modernas, escalables y dinámicas.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Ver Proyectos <i class="ph ph-arrow-right"></i></a>
+                    <a href="https://github.com/jlg777" target="_blank" class="btn btn-secondary"><i class="ph ph-github-logo"></i> GitHub</a>
+                </div>
+            </div>
+            <div class="hero-image slide-in-right">
+                <!-- Glowing Profile Placeholder -->
+                <div class="profile-card">
+                    <div class="profile-img-container">
+                        <img src="https://avatars.githubusercontent.com/u/128795058?v=4" alt="J0RG1T0 Profile" id="github-avatar">
+                    </div>
+                    <div class="profile-stats">
+                        <div class="stat"><span class="stat-num">64</span><span class="stat-label">Repositorios</span></div>
+                        <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Años Exp.</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section">
+            <div class="section-header fade-in">
+                <h2>Tecnologías Principales</h2>
+                <p>Mi ecosistema de desarrollo y herramientas favoritas.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card fade-up" style="--delay: 0.1s">
+                    <i class="ph ph-file-js text-yellow"></i>
+                    <h3>JavaScript</h3>
+                    <p>Experiencia profunda en ES6+</p>
+                </div>
+                <div class="skill-card fade-up" style="--delay: 0.2s">
+                    <i class="ph ph-file-ts text-blue"></i>
+                    <h3>TypeScript</h3>
+                    <p>Tipado estático y escalabilidad</p>
+                </div>
+                <div class="skill-card fade-up" style="--delay: 0.3s">
+                    <i class="ph ph-rocket text-orange"></i>
+                    <h3>Astro & Next.js</h3>
+                    <p>Frameworks modernos y SSR</p>
+                </div>
+                <div class="skill-card fade-up" style="--delay: 0.4s">
+                    <i class="ph ph-database text-green"></i>
+                    <h3>Node.js & Express</h3>
+                    <p>Backend robusto y APIs REST</p>
+                </div>
+                <div class="skill-card fade-up" style="--delay: 0.5s">
+                    <i class="ph ph-file-html text-red"></i>
+                    <h3>HTML & CSS</h3>
+                    <p>Maquetación semántica y responsiva</p>
+                </div>
+                <div class="skill-card fade-up" style="--delay: 0.6s">
+                    <i class="ph ph-hard-drives text-cyan"></i>
+                    <h3>Bases de Datos</h3>
+                    <p>MySQL, SQLite, Sequelize</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <div class="section-header fade-in">
+                <h2>Proyectos Destacados</h2>
+                <p>Una selección de mis trabajos más recientes y relevantes.</p>
+            </div>
+            <div class="projects-grid">
+                
+                <article class="project-card fade-up">
+                    <div class="project-image" style="background: linear-gradient(135deg, #1e1e2f 0%, #2a2a40 100%);">
+                        <i class="ph ph-robot" style="font-size: 4rem; color: var(--accent);"></i>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">AI Agents</span>
+                        </div>
+                        <h3>CervecerIA</h3>
+                        <p>Plataforma de asistente inteligente que automatiza consultas y tareas mediante agentes modulares basados en IA.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/jlg777/CervecerIA" target="_blank" class="link-btn"><i class="ph ph-github-logo"></i> Código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card fade-up" style="--delay: 0.2s">
+                    <div class="project-image" style="background: linear-gradient(135deg, #2f1e2e 0%, #402a3a 100%);">
+                        <i class="ph ph-phone-call" style="font-size: 4rem; color: #ff758f;"></i>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">WebSockets</span>
+                        </div>
+                        <h3>Portero-app</h3>
+                        <p>App web de comunicación entre portería y residentes. Permite llamadas a departamentos y chat en tiempo real.</p>
+                        <div class="project-links">
+                            <a href="https://portero-app-eight.vercel.app" target="_blank" class="link-btn primary-link"><i class="ph ph-globe"></i> Demo</a>
+                            <a href="https://github.com/jlg777/Portero-app" target="_blank" class="link-btn"><i class="ph ph-github-logo"></i> Código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card fade-up" style="--delay: 0.3s">
+                    <div class="project-image" style="background: linear-gradient(135deg, #1e2a2f 0%, #2a3d40 100%);">
+                        <i class="ph ph-shield-check" style="font-size: 4rem; color: #48bfe3;"></i>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Postgres</span>
+                        </div>
+                        <h3>Login Next Postgres</h3>
+                        <p>Sistema completo de autenticación y gestión de usuarios utilizando Next.js y base de datos PostgreSQL.</p>
+                        <div class="project-links">
+                            <a href="https://login-next-postgres.vercel.app" target="_blank" class="link-btn primary-link"><i class="ph ph-globe"></i> Demo</a>
+                            <a href="https://github.com/jlg777/Login-Next-Postgres" target="_blank" class="link-btn"><i class="ph ph-github-logo"></i> Código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card fade-up" style="--delay: 0.4s">
+                    <div class="project-image" style="background: linear-gradient(135deg, #2e301d 0%, #424528 100%);">
+                        <i class="ph ph-check-square-offset" style="font-size: 4rem; color: #d4d700;"></i>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Express.js</span>
+                            <span class="tag">OAuth</span>
+                        </div>
+                        <h3>Todos Login Google</h3>
+                        <p>App de gestión de tareas con autenticación vía Google (Passport) y base de datos SQLite.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/jlg777/todos-login-google" target="_blank" class="link-btn"><i class="ph ph-github-logo"></i> Código</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+            
+            <div class="more-projects fade-in">
+                <a href="https://github.com/jlg777" target="_blank" class="btn btn-outline">Ver los 64 repositorios en GitHub <i class="ph ph-arrow-up-right"></i></a>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section fade-in">
+            <div class="contact-card glass-panel">
+                <h2>¿Listo para colaborar?</h2>
+                <p>Si tienes un proyecto en mente o buscas un Full Stack Developer, no dudes en contactarme.</p>
+                <a href="mailto:proyectojlg777@gmail.com" class="btn btn-primary"><i class="ph ph-envelope-simple"></i> proyectojlg777@gmail.com</a>
+                <div class="social-links mt-4">
+                    <a href="https://github.com/jlg777" target="_blank" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 J0RG1T0. Desarrollador Web Full Stack.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
