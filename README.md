@@ -26,14 +26,14 @@ El objetivo de este proyecto es evaluar y comparar el código, las decisiones de
 ## 🔍 Análisis Detallado de los Enfoques
 
 ### 📁 PORTFOLIO 1 — La Perspectiva de OpenAI Codex (Convencional y Literal)
-*Ubicación: [PORTFOLIO 1](file:///c:/Users/jgrandia/Desktop/DEV/2026%20I/PORTOLIO/PORTFOLIO%201)*
+*Ubicación: [PORTFOLIO 1]*
 
 Este portfolio representa el enfoque tradicional de generación de código basado en plantillas comunes:
 * **Branding:** Utiliza directamente el alias de GitHub `J0RG1T0` y la bio literal de la cuenta. 
 * **Diseño:** Emplea una paleta oscura convencional, con formas de fondo difuminadas estáticas. La tipografía combina *Inter* con *Outfit* para darle un toque moderno, y usa la librería *Phosphor Icons*.
 * **Interactividad:** Limitada a animaciones estándar al hacer scroll (`fade-in`, `fade-up`) y un menú hamburguesa básico.
 * **Presentación de Proyectos:** Muestra los proyectos en tarjetas individuales que listan de forma textual el nombre, lenguaje, descripción y links a GitHub.
-* **Análisis de Perfil Asociado:** [jlg777_perfil_github.md](file:///c:/Users/jgrandia/Desktop/DEV/2026%20I/PORTOLIO/PORTFOLIO%201/jlg777_perfil_github.md) (un resumen estructurado de repositorios).
+* **Análisis de Perfil Asociado:** [jlg777_perfil_github.md] (un resumen estructurado de repositorios).
 
 > [!NOTE]  
 > **Resultado:** Un sitio web limpio, 100% funcional y bien estructurado, pero que carece de personalidad propia o de elementos visuales que llamen fuertemente la atención del usuario final.
@@ -41,14 +41,14 @@ Este portfolio representa el enfoque tradicional de generación de código basad
 ---
 
 ### 📁 PORTFOLIO 2 — La Perspectiva de OpenCode (Elegante y Estructurado)
-*Ubicación: [PORTFOLIO 2](file:///c:/Users/jgrandia/Desktop/DEV/2026%20I/PORTOLIO/PORTFOLIO%202)*
+*Ubicación: [PORTFOLIO 2]*
 
 OpenCode muestra una evolución hacia un diseño técnico más robusto, centrado en la narrativa del desarrollador:
 * **Branding:** Sigue usando el alias `J0RG1T0`, pero introduce una sección de "Narrativa de GitHub" para contar una historia de aprendizaje.
 * **Diseño:** Un fondo oscuro más pulido (`#08111f`) con una cuadrícula sutil de fondo (`.bg-grid`) y orbes flotantes de colores tenues. Utiliza la tipografía de alto contraste *Space Grotesk*.
 * **Interactividad:** Las animaciones se ejecutan mediante un script JS que inyecta clases `reveal` dinámicamente cuando los elementos entran al viewport mediante un `IntersectionObserver`.
 * **Estructura del Contenido:** Añade una línea de tiempo (timeline) que organiza la trayectoria técnica en 5 capas evolutivas de aprendizaje (Base visual $\rightarrow$ Interactividad $\rightarrow$ APIs $\rightarrow$ Datos $\rightarrow$ Realtime e IA).
-* **Análisis de Perfil Asociado:** [github_profile_analysis_jlg777.md](file:///c:/Users/jgrandia/Desktop/DEV/2026%20I/PORTOLIO/PORTFOLIO%202/github_profile_analysis_jlg777.md) (un reporte detallado con fechas e historia técnica inferida en 6 etapas).
+* **Análisis de Perfil Asociado:** [github_profile_analysis_jlg777.md] (un reporte detallado con fechas e historia técnica inferida en 6 etapas).
 
 > [!TIP]  
 > **Resultado:** Excelente enfoque en la narrativa técnica y en la estructuración de la experiencia del desarrollador, ideal para una lectura rápida por parte de reclutadores técnicos.
@@ -56,7 +56,7 @@ OpenCode muestra una evolución hacia un diseño técnico más robusto, centrado
 ---
 
 ### 📁 PORTFOLIO 3 — La Perspectiva de Antigravity (Ultra-Premium e Interactivo)
-*Ubicación: [PORTFOLIO 3](file:///c:/Users/jgrandia/Desktop/DEV/2026%20I/PORTOLIO/PORTFOLIO%203)*
+*Ubicación: [PORTFOLIO 3]*
 
 Antigravity adopta un enfoque agentic premium enfocado en la experiencia sensorial del usuario final, maximizando la interactividad y la fidelidad técnica:
 * **Branding Superior:** Identifica con precisión al programador con su nombre real **"Jorge Grandia"** basándose en la información inferida del entorno del sistema, elevando la presentación profesional de un alias de internet a una marca personal real.
@@ -83,9 +83,9 @@ Puedes abrir cualquiera de los portfolios directamente en tu navegador o levanta
 
 ### Opción 1: Abrir directamente el HTML
 Solo ve a la carpeta del portfolio que desees revisar y abre el archivo `index.html` en tu navegador preferido:
-* [PORTFOLIO 1/index.html](file:///c:/Users/jgrandia/Desktop/DEV/2026%20I/PORTOLIO/PORTFOLIO%201/index.html)
-* [PORTFOLIO 2/index.html](file:///c:/Users/jgrandia/Desktop/DEV/2026%20I/PORTOLIO/PORTFOLIO%202/index.html)
-* [PORTFOLIO 3/index.html](file:///c:/Users/jgrandia/Desktop/DEV/2026%20I/PORTOLIO/PORTFOLIO%203/index.html)
+* [PORTFOLIO 1/index.html]
+* [PORTFOLIO 2/index.html]
+* [PORTFOLIO 3/index.html]
 
 ### Opción 2: Usar un servidor de desarrollo rápido (Recomendado)
 Para una experiencia óptima con animaciones y carga de recursos, puedes iniciar un servidor de desarrollo local. 
